@@ -1,0 +1,16 @@
+build/
+.waf*/
+.lock-waf*
+__pycache__/
+*.pyc
+*.obj
+*.o
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+*.ilk
+.vs/
